@@ -8,11 +8,11 @@ between 2.0.0 and 2.1.0 a useful guide to what's involved in updating. They can 
 
 ## Contents
 
-+ [TypeClass changes]
-+ [RecordType replaced by record and union type literals]
-+ [No Generic instances for HList and Coproduct]
-+ [Record/union definitions now in labelled package]
-+ [Typeable changes for null and intersection types]
++ [TypeClass changes](./Migration-guide:-shapeless-2.0.0-to-2.1.0#typeclass-changes)
++ [RecordType replaced by record and union type literals](./Migration-guide:-shapeless-2.0.0-to-2.1.0#recordtype-replaced-by-record-and-union-type-literals)
++ [No Generic instances for HList and Coproduct](./Migration-guide:-shapeless-2.0.0-to-2.1.0#no-generic-instances-for-hlist-and-coproduct)
++ [Record/union definitions now in labelled package](./Migration-guide:-shapeless-2.0.0-to-2.1.0#record/union-definitions-now-in-labelled-package)
++ [Typeable changes for null and intersection types](./Migration-guide:-shapeless-2.0.0-to-2.1.0#typeable-changes-for-null-and-intersection-types)
 
 ### TypeClass changes
 
