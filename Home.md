@@ -12,9 +12,9 @@ widely in production systems wherever there are arities to be abstracted over an
   + [shapeless-2.1.0-RC1](#shapeless-210-RC1)
   + [shapeless-2.0.0](#shapeless-200)
   + [shapeless-1.2.4](#shapeless-124)
-+ [Migration guides](#migration-guides)
-  + [shapeless-2.0.0 to shapeless-2.1.0](#shapeless-200-shapeless-210)
-  + [shapeless-1.2.4 to shapeless-2.0.0](#shapeless-124-shapeless-200)
++ Migration guides
+  + [[shapeless-2.0.0 to shapeless-2.1.0|Migration-guide:-shapeless-2.0.0-to-2.1.0]]
+  + [[shapeless-1.2.4 to shapeless-2.0.0|Migration-guide:-shapeless-1.2.4-to-2.0.0]]
 + [Building shapeless](#building-shapeless)
 + [Contributors](#contributors)
 
