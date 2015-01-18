@@ -18,14 +18,14 @@ between 2.0.0 and 2.1.0 a useful guide to what's involved in updating. They can 
 
 The type class deriving infrastructure included in shapeless-2.0.0 has been significantly reworked in shapeless-2.1.0.
 It is now implemented entierly in terms of the `Generic` and `Lazy` type class primitives. Some applications which
-required more flexibility that `TypeClass` could provide can now be implemented directly in terms of those primitives
+required more flexibility than `TypeClass` could provide can now be implemented directly in terms of those primitives
 and general Scala implicit-based type level computation as seen throughout shapeless.
 
 Applications already using the shapeless-2.0.0 `TypeClass` infrastructure will need the following minor modifications,
 
 * Removal of `auto._` imports.
 
-Previously type class instances were only derived automatically in scopes where a wildcard import from the `auto`
+Previously type class instances were only derived automatically in scopes with a wildcard import from the `auto`
 member of the type classes companion object. This mechanism didn't transfer over well to the new implementation and in
 any case experience showed it to be overly verbose while adding little value.
 
@@ -74,9 +74,9 @@ type R = schema.Record
 type U = schema.Union
 ```
 
-Whilst this was workable in simple case, it was verbose and clumsy.
+Whilst this was workable in simple cases, it was verbose and clumsy.
 
-In shapeless-2.1.0 this mechanism is replaced by an direct way to express record and union types without requiring a
+In shapeless-2.1.0 this mechanism is replaced by a direct way to express record and union types without requiring a
 value for them to be inferred from,
 
 ```scala
@@ -93,12 +93,12 @@ explicit types are required (primarily in tests) this notation is an improvement
 In shapeless-2.0.0 `Generic` instances were provided for `HLists` and `Coproducts`. These instances where identity
 functions which, while somewhat motivated, were inconsistent with the way that other types were represented
 generically. Because these types are used _as_ generic representations of other types it proved to be awkward in
-practice for them to have generic representations themselves, and as such it seems better to remove the instances
+practice for them to have generic representations of themselves, and as such it seems better to remove the instances
 altogether.
 
 It is unlikely that this change will impact users of `Generic`. Since code expecting to handle arbitrary data types
 via their generic representations will already have direct handling for `HLists` and `Coproducts` the absence of
-`Generic` instances for them should be problematic and may have the benefit of eliminating sources of implicit
+`Generic` instances for them should not be problematic and may have the benefit of eliminating sources of implicit
 ambiguity which might have been problematic with shapeless-2.0.0.
 
 ### Record/union definitions now in labelled package
