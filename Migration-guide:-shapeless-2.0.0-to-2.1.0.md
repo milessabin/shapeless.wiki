@@ -53,7 +53,7 @@ Previously type class instances were only derived automatically in scopes with a
 member of the type classes companion object. This mechanism didn't transfer over well to the new implementation and in
 any case experience showed it to be overly verbose while adding little value.
 
-* Implicit `TypeClass` member replace by `typeClass` object in type class companion.
+* Implicit `TypeClass` member replaced by `typeClass` object in type class companion.
 
 Where previously the type class derivation rules where introduced via an implicit definition of the form,
 
