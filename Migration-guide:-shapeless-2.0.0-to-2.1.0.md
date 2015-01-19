@@ -1,8 +1,9 @@
 <!-- --- title: Migration guide: shapeless 2.0.0 to 2.1.0 -->
 
 shapeless-2.1.0 is largely backwards source compatible with shapeless-2.0.0, however you might need to make some minor
-changes as documented below. You might also find the complete set of differences in shapeless's examples and tests
-between 2.0.0 and 2.1.0 a useful guide to what's involved in updating. They can be found in [this commit][delta].
+changes as documented below. You might also find the complete set of changes required to make shapeless's examples and
+tests in version 2.0.0 compatible with 2.1.0 a useful guide to what's involved in updating. They can be found in
+[this commit][delta].
 
 [delta]: https://github.com/milessabin/shapeless/commit/78179ef8f826c182ae29039f0b860b971f4ed1d9
 
