@@ -8,11 +8,34 @@ between 2.0.0 and 2.1.0 a useful guide to what's involved in updating. They can 
 
 ## Contents
 
++ [Macro Paradise plugin required for Scala 2.10.x](./Migration-guide:-shapeless-2.0.0-to-2.1.0#macro-paradise-plugin-required-for-scala-210x)
 + [TypeClass changes](./Migration-guide:-shapeless-2.0.0-to-2.1.0#typeclass-changes)
 + [RecordType replaced by record and union type literals](./Migration-guide:-shapeless-2.0.0-to-2.1.0#recordtype-replaced-by-record-and-union-type-literals)
 + [No Generic instances for HList and Coproduct](./Migration-guide:-shapeless-2.0.0-to-2.1.0#no-generic-instances-for-hlist-and-coproduct)
 + [Record/union definitions now in labelled package](./Migration-guide:-shapeless-2.0.0-to-2.1.0#recordunion-definitions-now-in-labelled-package)
 + [Typeable changes for null and intersection types](./Migration-guide:-shapeless-2.0.0-to-2.1.0#typeable-changes-for-null-and-intersection-types)
+
+### Macro Paradise plugin required for Scala 2.10.x
+
+shapeess 2.1.0 now makes use of [fundep materialization][fundep] which overcomes a limitation of implicit macros in
+Scala 2.10.x that [affected shapeless-2.0.0][limitation]. This is available by default in Scala 2.11.x, and is
+available for Scala 2.10.x via the [Macro Paradise compiler plugin][paradise]. When Scala 2.10.5 is released it will
+be available without the plugin by enabling the `-Yfundep-materialization` scalac flag in your build.
+
+In the meantime, for Scala versions <= 2.10.4 you should add the following to your SBT build,
+
+```scala
+scalaVersion := "2.10.4"
+
+libraryDependencies ++= Seq(
+  "com.chuusai" % "shapeless_2.10.4" % "2.1.0-RC1",
+  compilerPlugin("org.scalamacros" % "paradise_2.10.4" % "2.0.1")
+)
+```
+
+[fundep]: http://docs.scala-lang.org/overviews/macros/implicits.html#fundep_materialization
+[limitation]: https://github.com/milessabin/shapeless/wiki/Migration-guide:-shapeless-1.2.4-to-2.0.0#iso-is-now-generic
+[paradise]: http://docs.scala-lang.org/overviews/macros/paradise.html
 
 ### TypeClass changes
 
