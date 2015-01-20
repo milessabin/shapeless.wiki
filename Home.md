@@ -254,7 +254,7 @@ merged into the scala-2.10.x branch with only the minimal changes needed for for
 + Dale Wijnand <dale.wijnand@gmail.com> [@dwijnand](https://twitter.com/dwijnand)
 + Dario Rexin <dario.rexin@r3-tech.de> [@evonox](https://twitter.com/evonox)
 + Eugene Burmako <xeno.by@gmail.com> [@xeno_by](https://twitter.com/xeno_by)
-+ Filipe Nepomuceno <filinep@gmail.com
++ Filipe Nepomuceno <filinep@gmail.com>
 + George Leontiev <folone@gmail.com> [@folone](https://twitter.com/folone)
 + Howard Branch <purestgreen@gmail.com> [@purestgreen](https://twitter.com/purestgreen)
 + Huw Giddens <hgiddens@gmail.com>
@@ -263,7 +263,7 @@ merged into the scala-2.10.x branch with only the minimal changes needed for for
 + Johannes Rudolph <johannes.rudolph@gmail.com> [@virtualvoid](https://twitter.com/virtualvoid)
 + Joni Freeman <joni.freeman@ri.fi> [@jonifreeman](https://twitter.com/jonifreeman)
 + Julien Tournay <boudhevil@gmail.com> [@skaalf](https://twitter.com/skaalf)
-+ Jules Gosnell <jules_gosnell@yahoo.com
++ Jules Gosnell <jules_gosnell@yahoo.com>
 + Kevin Wright <kev.lee.wright@gmail.com> [@thecoda](https://twitter.com/thecoda)
 + Lars Hupel <lars.hupel@mytum.de> [@larsr_h](https://twitter.com/larsr_h)
 + Mario Pastorelli <mario.pastorelli@teralytics.ch> [@mapastr](https://twitter.com/mapastr)
