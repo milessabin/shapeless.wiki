@@ -13,7 +13,7 @@ made more consistent with those available for `HList`s. The observation that it 
 `Coproduct` operation corresponding to every `HList` operation underpins work that will be done in
 shapeless 3.0.0.
 
-|                     |: HList  :|: record :|: Coproduct :|: union  :|: tuple  :|: product :|
+|                     |  HList   |  record  |  Coproduct  |  union   |  tuple   |  product  |
 |:--------------------|----------|----------|-------------|----------|----------|-----------|
 | ::                  | &#10004; |          |             |          |          |           |
 | +:                  | &#10004; |          |             |          | &#10004; |           |
