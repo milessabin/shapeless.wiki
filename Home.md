@@ -20,10 +20,10 @@ widely in production systems wherever there are arities to be abstracted over an
 
 ## Finding out more about the project
 
-A full feature overview of shapeless-2.1.0 is in preparation. In the meantime, please refer to the
-[[release notes|Release-notes:-shapeless-2.1.0]] and the feature overview for shapeless-2.0.0 which can be found
-[[here|Feature-overview:-shapeless-2.0.0]]. If you are upgrading from shapeless-2.0.0 you will find the
-[[migration guide|Migration-guide:-shapeless-2.0.0-to-2.1.0]] useful.
+A full [[feature overview of shapeless-2.1.0|Feature-overview:-shapeless-2.0.0]] is in preparation. In the meantime,
+please refer to the [[release notes|Release-notes:-shapeless-2.1.0]] and the feature overview for shapeless-2.0.0
+which can be found [[here|Feature-overview:-shapeless-2.0.0]]. If you are upgrading from shapeless-2.0.0 you will find
+the [[migration guide|Migration-guide:-shapeless-2.0.0-to-2.1.0]] useful.
 
 shapeless is part of the [Typelevel][typelevel] family of projects. It is an Open Source project under the Apache
 License v2, hosted on [github][source]. Binary artefacts are published to the

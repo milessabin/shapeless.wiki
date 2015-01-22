@@ -4,6 +4,8 @@
 
 All the examples below assume you have previously imported shapeless.\_
 
+See also the [[feature overview for shapeless 2.0.0|Feature-overview:-shapeless-2.0.0]].
+
 ### Operations on HLists/records/Coproducts/unions/Tuples/products
 
 shapeless provides a broad range of operations on `HLists`s, `Coproduct`s, shapeless records and unions,
