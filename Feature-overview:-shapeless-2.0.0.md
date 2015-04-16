@@ -652,7 +652,7 @@ everywhere(inc)(tree)
 ```
 
 A natural extension of `Generic`'s mapping of the content of data types onto a sum of products representation is to
-a mapping of the data type including its constructor and field names onto a labelled sum of products repesentation,
+a mapping of the data type including its constructor and field names onto a labelled sum of products representation,
 ie. a representation in terms of the discriminated unions and records that we saw above. This is provided by
 `LabelledGeneric`. Currently it provides the underpinnings for the use of shapeless lenses with symbolic path
 selectors (see next section) and it is expected that it will support many scenarios which would otherwise require the
