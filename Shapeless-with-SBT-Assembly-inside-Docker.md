@@ -49,7 +49,15 @@ can loose debugging information.
 * Clone https://github.com/milessabin/shapeless
 * Locate branch/version of interest to you
 * Add (and commit) `"-Xmax-classfile-name 240"` to _scalacOption_ in _Build.scala_ 
-* Similar to https://github.com/flurdy/shapeless/commit/db06cecb3a43ddfde69eb56a1746c991b50cc655
+* Similar to https://github.com/flurdy/shapeless/commit/db06cecb3a43ddfde69eb56a1746c991b50cc655 
+* In your application exclude the real shapeless from your build (v1.2.4 in example below)
+
+    `assemblyExcludedJars in assembly := {`  
+         `val cp = (fullClasspath in assembly).value`  
+         `cp filter {_.data.getName == "shapeless_2.11-1.2.4.jar"}`  
+    `}`
+
+* Similar to https://github.com/flurdy/docker-compose-machine-swarm-cloud-example/blob/master/service/build.sbt#L42 
 
 ### Internal Maven/Ivy repository
 
@@ -57,16 +65,12 @@ can loose debugging information.
 * https://github.com/milessabin/shapeless/blob/master/project/Build.scala#L55
 * Build and deploy your shapeless clone to your internal Maven/Ivy repository
 * Add this custom version to your application dependencies
-* Exclude the real shapeless from your build
-* Similar to https://github.com/flurdy/docker-compose-machine-swarm-cloud-example/blob/master/service/build.sbt#L42 
 
 ### Bundle JAR inside application
 
 * Build your shapeless clone
 * Add the JAR to your application's _/lib_ folder (create the folder if not in the root)
 * Similar to https://github.com/flurdy/docker-compose-machine-swarm-cloud-example/tree/master/service/lib
-* Exclude the real shapeless jar from the build
-* Similar to https://github.com/flurdy/docker-compose-machine-swarm-cloud-example/blob/master/service/build.sbt#L42
 * Add  `"-Xmax-classfile-name 240"` to _scalacOption_ in your application too
 * Similar to https://github.com/flurdy/docker-compose-machine-swarm-cloud-example/blob/master/service/build.sbt#L7 
 * Or add `scalacOptions ++= Seq("-Xmax-"lassfile-name","240")` to your _~/.sbt/0.13/local.sbt_
