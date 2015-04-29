@@ -58,7 +58,7 @@ can loose debugging information.
 * Build and deploy your Shapeless clone to your internal Maven/Ivy repository
 * Add this custom version to your application dependencies
 * Exclude the real Shapeless from your build
-* Similar to https://github.com/flurdy/docker-compose-machine-swarm-cloud-example/blob/master/service/build.sbt#L7 
+* Similar to https://github.com/flurdy/docker-compose-machine-swarm-cloud-example/blob/master/service/build.sbt#L42 
 
 ### Bundle JAR inside application
 
