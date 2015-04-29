@@ -73,6 +73,6 @@ can loose debugging information.
 * Similar to https://github.com/flurdy/docker-compose-machine-swarm-cloud-example/tree/master/service/lib
 * Add  `"-Xmax-classfile-name 240"` to _scalacOption_ in your application too
 * Similar to https://github.com/flurdy/docker-compose-machine-swarm-cloud-example/blob/master/service/build.sbt#L7 
-* Or add `scalacOptions ++= Seq("-Xmax-"lassfile-name","240")` to your _~/.sbt/0.13/local.sbt_
+* Or add `scalacOptions ++= Seq("-Xmax-classfile-name","240")` to your _~/.sbt/0.13/local.sbt_
 * Similar to https://github.com/flurdy/docker-compose-machine-swarm-cloud-example/blob/master/service/src/main/resources/local.sbt
 
