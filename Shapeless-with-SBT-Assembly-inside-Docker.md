@@ -1,8 +1,8 @@
-# Shapeless with SBT Assembly inside Docker 
+# shapeless with SBT Assembly inside Docker 
 
 
 If your application:
-* has a dependency on Shapeless  
+* has a dependency on shapeless  
 * directly or transitively via e.g. Slick or Spray/Akka-Http
 * it is built with SBT Assembly (or similar)
 * and is assembled inside Docker 
@@ -32,11 +32,11 @@ problem if you assemble your application JAR inside Docker using SBT Assembly. S
 explodes all dependency jars, so the classes become local files and rolls them into one
 application super jar. 
 
-And as Shapeless can include files with a file name up to the limit of 255 characters these files 
+And as shapeless can include files with a file name up to the limit of 255 characters these files 
 will conflict and fail the assembly build when done inside Docker. 
 
 
-Changing this by default for everyone to e.g. 242 in Shapeless is not currently advisable. As that 
+Changing this by default for everyone to e.g. 242 in shapeless is not currently advisable. As that 
 will still break for encrypted disks, is inconsistent with the other libraries, and more importantly
 can loose debugging information.
 
@@ -55,14 +55,14 @@ can loose debugging information.
 
 * Change the cloned project's name or custom version in _Build.scala_. E.g. _shapeless-docker_
 * https://github.com/milessabin/shapeless/blob/master/project/Build.scala#L55
-* Build and deploy your Shapeless clone to your internal Maven/Ivy repository
+* Build and deploy your shapeless clone to your internal Maven/Ivy repository
 * Add this custom version to your application dependencies
-* Exclude the real Shapeless from your build
+* Exclude the real shapeless from your build
 * Similar to https://github.com/flurdy/docker-compose-machine-swarm-cloud-example/blob/master/service/build.sbt#L42 
 
 ### Bundle JAR inside application
 
-* Build your Shapeless clone
+* Build your shapeless clone
 * Add the JAR to your application's _/lib_ folder (create the folder if not in the root)
 * Similar to https://github.com/flurdy/docker-compose-machine-swarm-cloud-example/tree/master/service/lib
 * Exclude the real shapeless jar from the build
