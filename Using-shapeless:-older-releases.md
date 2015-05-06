@@ -1,6 +1,6 @@
 <!-- --- title: Using shapeless: older releases -->
 
-Unless absolutely necessary, please use a current release [[current release|Using-shapeless:-current-release.md]] of
+Unless absolutely necessary, please use a current release [[current release|Using-shapeless:-current-release]] of
 shapeless.
 
 Binary artefacts of older shapeless released available on Maven Central.
