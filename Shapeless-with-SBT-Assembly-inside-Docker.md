@@ -1,4 +1,4 @@
-# shapeless with SBT Assembly inside Docker 
+<!-- --- title: shapeless with SBT Assembly inside Docker -->
 
 
 If your application:
