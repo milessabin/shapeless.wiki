@@ -8,10 +8,9 @@ widely in production systems wherever there are arities to be abstracted over an
 
 ## Contents
 + [Finding out more about the project](#finding-out-more-about-the-project)
-+ [Using shapeless](#using-shapeless)
-  + [shapeless-2.1.0-RC1](#shapeless-210-RC1)
-  + [shapeless-2.0.0](#shapeless-200)
-  + [shapeless-1.2.4](#shapeless-124)
++ Using shapeless
+  + [[Current release|Using-shapeless:-current-release]
+  + [[Older releases|Using-shapeless:-older-releases]
 + Migration guides
   + [[shapeless-2.0.0 to shapeless-2.1.0|Migration-guide:-shapeless-2.0.0-to-2.1.0]]
   + [[shapeless-1.2.4 to shapeless-2.0.0|Migration-guide:-shapeless-1.2.4-to-2.0.0]]
@@ -73,156 +72,6 @@ is too small, and guidance is always available.
 [codeofconduct]: http://typelevel.org/conduct.html
 [lowhangingfruit]: https://github.com/milessabin/shapeless/issues?q=is%3Aopen+is%3Aissue+label%3A%22Low+hanging+fruit%22
 
-## Using shapeless
-
-Binary release artefacts are published to the [Sonatype OSS Repository Hosting service][sonatype] and synced to Maven
-Central. Snapshots of the master and scala-2.10.x branches are built using [Travis CI][ci] and automatically published
-to the Sonatype OSS Snapshot repository. To include the Sonatype repositories in your SBT build you should add,
-
-```scala
-resolvers ++= Seq(
-  Resolver.sonatypeRepo("releases"),
-  Resolver.sonatypeRepo("snapshots")
-)
-```
-
-Please be aware that SBT 0.13.6 has an [issue][namehashing] related to its new name hashing feature which when
-compiling with shapeless might cause SBT to loop indefinitely consuming all heap. Workarounds are to move to an
-earlier (0.13.5) or later (0.13.7) SBT version or disable name hashing by adding,
-
-```scala
-incOptions := incOptions.value.withNameHashing(false)
-```
-
-to your settings.
-
-[ci]: https://travis-ci.org/milessabin/shapeless
-
-### shapeless-2.1.0-RC1
-
-Builds are available for Scala 2.11.x and for Scala 2.10.4. The main line of development for
-shapeless 2.1.0 is Scala 2.11.5 with Scala 2.10.x supported via the macro paradise compiler plugin.
-
-```scala
-scalaVersion := "2.11.5"
-
-libraryDependencies ++= Seq(
-  "com.chuusai" %% "shapeless" % "2.1.0-RC1"
-)
-```
-
-Note that for Scala 2.10.4 you must provide an explicit Scala version suffix to your shapeless dependency, and it is
-recommanded to add the macro paradise plugin to your build, for some macros provided by shapeless to work smoothly,
-
-```scala
-scalaVersion := "2.10.4"
-
-libraryDependencies ++= Seq(
-  "com.chuusai" % "shapeless_2.10.4" % "2.1.0-SNAPSHOT" changing(),
-  compilerPlugin("org.scalamacros" % "paradise_2.10.4" % "2.0.1")
-)
-```
-
-### shapeless-2.0.0
-
-Builds are available for Scala 2.11.x and for Scala 2.10.4.
-
-```scala
-// For Scala 2.11.x
-scalaVersion := "2.11.5"
-
-libraryDependencies ++= Seq(
-  "com.chuusai" %% "shapeless" % "2.0.0"
-)
-```
-
-For Scala 2.10.x you must specify a Scala version of at least 2.10.2, and add either `cross CrossVersion.full` or
-provide an explicit Scala version suffix to your shapeless dependency,
-
-```scala
-// For Scala 2.10.x >= 2.10.2
-scalaVersion := "2.10.4"
-
-libraryDependencies ++= Seq(
-  "com.chuusai" % "shapeless_2.10.4" % "2.0.0"
-  // "com.chuusai" % "shapeless" % "2.0.0" cross CrossVersion.full  // Alternatively ...
-)
-```
-
-Note that Scala 2.10.x releases are compatible with each other starting from 2.10.2, so a mismatch in minor versions
-above would be fine.
-
-If your project is built with Scala 2.10.4 and Scala 2.11.0 and later, then you will need to add the following,
-
-```scala
-val shapeless = Def setting (
-    CrossVersion partialVersion scalaVersion.value match {
-    case Some((2, scalaMajor)) if scalaMajor >= 11 => 
-      "com.chuusai" %% "shapeless" % "2.0.0"
-    case Some((2, 10)) => 
-      "com.chuusai" %  "shapeless" % "2.0.0" cross CrossVersion.full
-  }
-)
-
-libraryDependencies ++= Seq(
-  shapeless.value
-)
-```
-
-This is needed because the shapeless binaries for Scala 2.10 includes the Scala bug fix digit. There specific binaries for 2.10.2, 2.10.3 and 2.10.4, while in the Scala 2.11 series the bug fix digit is omitted.
-```scala
-"com.chuusai" %  "shapeless_2.10.2" % "2.0.0"
-
-"com.chuusai" %  "shapeless_2.10.3" % "2.0.0"
-
-"com.chuusai" %  "shapeless_2.10.4" % "2.0.0"
-
-"com.chuusai" %  "shapeless_2.11" % "2.0.0"
-```
-
-### shapeless-1.2.4
-
-Builds are available for Scala 2.9, 2.10 and 2.11. If you are working with Scala 2.10.2 or later you should use
-shapeless-2.1.0 instead.
-
-If your project is built with Scala 2.9.3 or earlier, then you will need to specify the `-Ydependent-method-types`
-compiler flag,
-
-```scala
-scalaVersion := "2.9.3"
-
-scalacOptions += "-Ydependent-method-types"
-
-libraryDependencies ++= Seq(
-  "com.chuusai" %% "shapeless" % "1.2.4"
-)
-```
-
-This option isn't necessary or supported in Scala 2.10 and later, so you should omit it if you are building with
-Scala 2.10.2 or later,
-
-```scala
-scalaVersion := "2.10.4"
-
-libraryDependencies ++= Seq(
-  "com.chuusai" %% "shapeless" % "1.2.4"
-)
-```
-
-If you want to be able to support building relative to both 2.9.3 and 2.10 and later then you should use the 2.10.4
-configuration above and add the following,
- 
-```scala
-scalacOptions <++= scalaVersion map { version =>
-  val Some((major, minor)) = CrossVersion.partialVersion(version)
-  if (major < 2 || (major == 2 && minor < 10)) 
-    Seq("-Ydependent-method-types")
-  else Nil
-}
-```
-
-which will set the `-Ydependent-method-types` compiler flag conditionally on the actual Scala version in use.
-
 ## Building shapeless
 
 shapeless is built with 0.13.7 or later. SBT 0.13.6 has an [issue][namehashing] related to its new name hashing
@@ -243,7 +92,9 @@ merged into the scala-2.10.x branch with only the minimal changes needed for for
 
 ## Contributors
 
++ Alexander Konovalov <alex.knvl@gmail.com> [@alexknvl](https://twitter.com/alexknvl)
 + Alexandre Archambault <alexandre.archambault@gmail.com> [@alxarchambault](https://twitter.com/alxarchambault)
++ Alistair Johnson <alistair.johnson@johnsonusm.com>
 + Alois Cochard <alois.cochard@gmail.com> [@aloiscochard](https://twitter.com/aloiscochard)
 + Andrew Brett <github@bretts.org> [@Ephemerix](https://twitter.com/Ephemerix)
 + Ben Hutchison <brhutchison@gmail.com> [@ben_hutchison](https://twitter.com/ben_hutchison)
@@ -253,6 +104,7 @@ merged into the scala-2.10.x branch with only the minimal changes needed for for
 + Cody Allen <ceedubs@gmail.com> [@fourierstrick](https://twitter.com/fourierstrick)
 + Dale Wijnand <dale.wijnand@gmail.com> [@dwijnand](https://twitter.com/dwijnand)
 + Dario Rexin <dario.rexin@r3-tech.de> [@evonox](https://twitter.com/evonox)
++ Denis Mikhaylov <notxcain@gmail.com> [@notxcain](https://twitter.com/@notxcain)
 + Eugene Burmako <xeno.by@gmail.com> [@xeno_by](https://twitter.com/xeno_by)
 + Filipe Nepomuceno <filinep@gmail.com>
 + George Leontiev <folone@gmail.com> [@folone](https://twitter.com/folone)
@@ -261,6 +113,7 @@ merged into the scala-2.10.x branch with only the minimal changes needed for for
 + Jason Zaugg <jzaugg@gmail.com> [@retronym](https://twitter.com/retronym)
 + Jean-Remi Desjardins <jeanremi.desjardins@gmail.com> [@jrdesjardins](https://twitter.com/jrdesjardins)
 + Johannes Rudolph <johannes.rudolph@gmail.com> [@virtualvoid](https://twitter.com/virtualvoid)
++ Johnny Everson <khronnuz@gmail.com> [@johnny_everson](https://twitter.com/johnny_everson)
 + Joni Freeman <joni.freeman@ri.fi> [@jonifreeman](https://twitter.com/jonifreeman)
 + Julien Tournay <boudhevil@gmail.com> [@skaalf](https://twitter.com/skaalf)
 + Jules Gosnell <jules_gosnell@yahoo.com>
@@ -284,3 +137,4 @@ merged into the scala-2.10.x branch with only the minimal changes needed for for
 + Stephen Compall <scompall@nocandysw.com> [@S11001001](https://twitter.com/S11001001)
 + Tom Switzer <thomas.switzer@gmail.com> [@tixxit](https://twitter.com/tixxit)
 + Travis Brown <travisrobertbrown@gmail.com> [@travisbrown](https://twitter.com/travisbrown)
++ Vladimir Matveev <vladimir.matweev@gmail.com> [@netvlm](https://twitter.com/netvlm)
