@@ -9,8 +9,8 @@ widely in production systems wherever there are arities to be abstracted over an
 ## Contents
 + [Finding out more about the project](#finding-out-more-about-the-project)
 + Using shapeless
-  + [[Current release|Using-shapeless:-current-release]
-  + [[Older releases|Using-shapeless:-older-releases]
+  + [[Current release|Using-shapeless:-current-release]]
+  + [[Older releases|Using-shapeless:-older-releases]]
 + Migration guides
   + [[shapeless-2.0.0 to shapeless-2.1.0|Migration-guide:-shapeless-2.0.0-to-2.1.0]]
   + [[shapeless-1.2.4 to shapeless-2.0.0|Migration-guide:-shapeless-1.2.4-to-2.0.0]]
