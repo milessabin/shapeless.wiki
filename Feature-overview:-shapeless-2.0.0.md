@@ -420,9 +420,9 @@ res3: String = foo
 
 ### Singleton-typed Symbols
 
-Scala's `Symbol` type, despite having it's own syntax and being isomorphic to the `String` type, isn't equipped with
-useful singeleton-typed literals. An encoding of singleton types for Symbol literals has proven to valuable (see
-below), and is represented by tagging the non-singleton type with the singleton type of the corresponding String
+Scala's `Symbol` type, despite having its own syntax and being isomorphic to the `String` type, isn't equipped with
+useful singleton-typed literals. An encoding of singleton types for `Symbol` literals has proven to valuable (see
+below), and is represented by tagging the non-singleton type with the singleton type of the corresponding `String`
 literal,
 
 ```scala
