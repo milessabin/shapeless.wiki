@@ -205,3 +205,4 @@ and multiple values.
 * Teads
 * Twitter
 * Underscore consulting
+* Toptal
