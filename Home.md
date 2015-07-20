@@ -33,6 +33,9 @@ to Gitter. Questions about shapeless are often asked and answered under the [sha
 articles on the implementation techniques can be found on [Miles's blog][blog], and Olivera, Moors and Odersky, [Type
 Classes as Object and Implicits][tcoi] is useful background material.
 
+There is a wide variety of projects which use shapeless in one way or another ... see the
+[[incomplete list of projects|Built-with-shapeless]] for ideas and inspiration.
+
 [features200]: https://github.com/milessabin/shapeless/wiki/Feature-overview:-shapeless-2.0.0
 [relnotes]: https://github.com/milessabin/shapeless/wiki/Release-notes:-shapeless-2.0.0
 [relnotes220]: https://github.com/milessabin/shapeless/wiki/Release-notes:-shapeless-2.2.0
