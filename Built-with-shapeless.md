@@ -206,3 +206,4 @@ and multiple values.
 * Toptal
 * Twitter
 * Underscore consulting
+* Verizon
