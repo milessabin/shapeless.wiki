@@ -202,6 +202,6 @@ and multiple values.
 * Intel
 * MFG Labs
 * Mister Bell
+* Teads
 * Twitter
 * Underscore consulting
-* Teads
