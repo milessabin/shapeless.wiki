@@ -53,8 +53,8 @@ VLBenchmarks except it is written in Scala, plays well with OpenCV, and can run 
 ##### Ensime
 [Ensime][ensime-server] is the ENhanced Scala Interaction Mode for text Editors (especially Emacs).
 
-##### Finagle
-[Finagle][finagle] is an extensible RPC system for the JVM, used to construct high-concurrency servers.
+##### Finch
+[Finch][finch] a scala idiomatic version of Finagle HTTP.
 
 ##### Frameless
 [Frameless][frameless] is a way of using Spark SQL without completely giving up types.
@@ -166,7 +166,7 @@ and multiple values.
 [delta]: https://github.com/stacycurl/delta
 [doobie]: https://github.com/tpolecat/doobie
 [ensime-server]: https://github.com/ensime/ensime-server
-[finagle]: https://twitter.github.io/finagle/
+[finch]: https://github.com/finagle/finch
 [frameless]: https://github.com/adelbertc/frameless
 [framian]: https://github.com/tixxit/framian
 [gremlin-scala]: https://github.com/mpollmeier/gremlin-scala
@@ -204,7 +204,6 @@ and multiple values.
 * Mister Bell
 * Teads
 * Toptal
-* Twitter
 * Underscore consulting
 * Verizon
 * QIWI
