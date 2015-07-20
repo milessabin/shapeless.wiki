@@ -201,5 +201,7 @@ and multiple values.
 * Comcast
 * Intel
 * MFG Labs
+* Mister Bell
 * Twitter
 * Underscore consulting
+* Teads
