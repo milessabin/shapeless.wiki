@@ -203,6 +203,6 @@ and multiple values.
 * MFG Labs
 * Mister Bell
 * Teads
+* Toptal
 * Twitter
 * Underscore consulting
-* Toptal
