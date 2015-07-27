@@ -119,6 +119,9 @@ contexts.
 ##### scodec
 [scodec][scodec] is a suite of Scala libraries for working with binary data.
 
+##### scrupal
+[scrupal][scrupal] is a reactive content management system currently in development. 
+
 ##### shapeless-contrib
 [shapeless-contrib][shapeless-contrib] provides automatic derivation of type class instances for Spire, ScalaCheck and
 Scalaz.
@@ -185,6 +188,7 @@ and multiple values.
 [scalaz-transfigure]: https://github.com/m50d/scalaz-transfigure
 [scaledn]: https://github.com/mandubian/scaledn
 [scodec]: http://scodec.org/
+[scrupal]: https://github.com/scrupal/scrupal
 [shapeless-contrib]: https://github.com/typelevel/shapeless-contrib
 [shapeless-refined-std]: https://github.com/alexarchambault/shapeless-refined-std
 [shapeless-rules]: https://github.com/mandubian/shapeless-rules
