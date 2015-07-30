@@ -9,7 +9,7 @@ Thanks to Alex Zhitnitsky ([@tkfxin][tkfxin]) of Takipi for contributing some of
 ### Libraries and applications using shapeless
 
 ##### Akka Stream Extensions
-[Akka Stream Extendsions][akka-stream-extensions] provides generic Sources/Flows/Sinks not provided out-of-the-box by
+[Akka Stream Extensions][akka-stream-extensions] provides generic Sources/Flows/Sinks not provided out-of-the-box by
 Akka-Stream.
 
 ##### Anorm
