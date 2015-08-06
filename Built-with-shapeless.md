@@ -123,7 +123,7 @@ contexts.
 
 ##### Shameless
 
-[Shameless][https://github.com/mandubian/shameless] is an experiment studying type-dependent structures in category theory (functor, applicative, monoid) & provides a type-dependent FingerTree that could be used to improve compile-time heterogenous lists.
+[Shameless](https://github.com/mandubian/shameless) is an experiment studying type-dependent structures in category theory (functor, applicative, monoid) & provides a type-dependent FingerTree that could be used to improve compile-time heterogenous lists.
 
 ##### shapeless-contrib
 [shapeless-contrib][shapeless-contrib] provides automatic derivation of type class instances for Spire, ScalaCheck and
