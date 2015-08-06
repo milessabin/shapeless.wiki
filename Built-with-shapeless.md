@@ -9,8 +9,7 @@ Thanks to Alex Zhitnitsky ([@tkfxin][tkfxin]) of Takipi for contributing some of
 ### Libraries and applications using shapeless
 
 ##### Akka Stream Extensions
-[Akka Stream Extensions][akka-stream-extensions] provides generic Sources/Flows/Sinks not provided out-of-the-box by
-Akka-Stream.
+[Akka Stream Extensions][akka-stream-extensions] provides full type-safe & compile-time Akka-Stream graph building with multiple dispatch/route/merge based on types & Shapeless coproducts.
 
 ##### Anorm
 [Anorm][anorm] is a simple data access layer that uses plain SQL to interact with the database and provides an API to
@@ -122,6 +121,10 @@ contexts.
 ##### scrupal
 [scrupal][scrupal] is a reactive content management system currently in development. 
 
+##### Shameless
+
+[Shameless][https://github.com/mandubian/shameless] is an experiment studying type-dependent structures in category theory (functor, applicative, monoid) & provides a type-dependent FingerTree that could be used to improve compile-time heterogenous lists.
+
 ##### shapeless-contrib
 [shapeless-contrib][shapeless-contrib] provides automatic derivation of type class instances for Spire, ScalaCheck and
 Scalaz.
@@ -131,7 +134,7 @@ Scalaz.
 collections: tuples, shapeless' HList and Sized.
 
 ##### shapeless-rules
-[shapeless-rules][shapeless-rules] Play 2.3 generic validation API using shapeless.
+[shapeless-rules][https://github.com/mandubian/shapeless-rules] providing Shapeless validation rules for [Julien Tournay's Generic validation API](https://github.com/mandubian/shapeless-rules).
 
 ##### spark-columnar
 [spark-columnar][spark-columnar] is a proof of concept project that uses Shapeless to optimize the in-memory data
