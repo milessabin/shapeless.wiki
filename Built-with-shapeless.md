@@ -133,8 +133,8 @@ Scalaz.
 [shapeless-refined-std][shapeless-refined-std] enriches the standard library, collections mostly, using the typelevel
 collections: tuples, shapeless' HList and Sized.
 
-##### shapeless-rules
-[shapeless-rules][https://github.com/mandubian/shapeless-rules] providing Shapeless validation rules for [Julien Tournay's Generic validation API](https://github.com/mandubian/shapeless-rules).
+##### Shapeless-Rules
+[shapeless-rules](https://github.com/mandubian/shapeless-rules) providing Shapeless validation rules for [Julien Tournay's Generic validation API](https://github.com/mandubian/shapeless-rules).
 
 ##### spark-columnar
 [spark-columnar][spark-columnar] is a proof of concept project that uses Shapeless to optimize the in-memory data
