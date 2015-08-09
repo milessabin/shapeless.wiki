@@ -136,6 +136,9 @@ collections: tuples, shapeless' HList and Sized.
 ##### Shapeless-Rules
 [shapeless-rules](https://github.com/mandubian/shapeless-rules) providing Shapeless validation rules for [Julien Tournay's Generic validation API](https://github.com/mandubian/shapeless-rules).
 
+##### Slickless
+[slickless](https://github.com/underscoreio/slickless) enables `HList` to be used as a row representation in a [Slick](http://slick.typesafe.com/) `Table`. 
+
 ##### spark-columnar
 [spark-columnar][spark-columnar] is a proof of concept project that uses Shapeless to optimize the in-memory data
 layout for RDDs in Spark.
