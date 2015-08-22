@@ -215,9 +215,9 @@ and multiple values.
 * Intel
 * MFG Labs
 * Mister Bell
+* QIWI
 * Teads
 * Toptal
-* Underscore consulting
+* [Underscore consulting](http://underscore.io/)
 * Verizon
-* QIWI
-* X.AI, AI who magically schedules meetings, New York City
+* [X.AI](https://x.ai/)
