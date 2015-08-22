@@ -69,7 +69,7 @@ VLBenchmarks except it is written in Scala, plays well with OpenCV, and can run 
 [incompletes][incompletes] demonstrates an implementation of Shapeless-powered automatic derivation for "incomplete"
 type class instances.
 
-#### itinere
+##### itinere
 [itinere](https://github.com/Fristi/itinere) Strongly typed bidirectional router
 
 ##### kittens
