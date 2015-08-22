@@ -69,6 +69,9 @@ VLBenchmarks except it is written in Scala, plays well with OpenCV, and can run 
 [incompletes][incompletes] demonstrates an implementation of Shapeless-powered automatic derivation for "incomplete"
 type class instances.
 
+#### itinere
+[itinere](https://github.com/Fristi/itinere) Strongly typed bidirectional router
+
 ##### kittens
 [kittens][kittens] is a Scala library which provides instances of type classes from the Cats library for arbitrary
 algebraic data types using shapeless-based automatic type class derivation.
