@@ -103,6 +103,9 @@ Traversal, Optional, Prism and Iso. Monocle is strongly inspired by Haskell Lens
 [PureCSV][purecsv] is a Scala library for working with the CSV format. The library gets rid of most of the boilerplate
 required to work with CSV.
 
+##### PureConfig
+[PureConfig][pureconfig] is a Scala library for loading configurations. The library works by generating the boilerplate required to load Scala types from the configuration files.
+
 ##### refined
 [refined][refined] is a Scala library for refining types with type-level predicates which constrain the set of values
 described by the refined type. It started as a port of the refined Haskell library.
@@ -192,6 +195,7 @@ and multiple values.
 [parboiled2]: http://parboiled2.org
 [picopickle]: https://github.com/netvl/picopickle
 [purecsv]: https://github.com/melrief/PureCSV
+[pureconfig]: https://github.com/melrief/pureconfig
 [refined]: https://github.com/fthomas/refined
 [scalacheck-shapeless]: https://github.com/alexarchambault/scalacheck-shapeless
 [scalaz-transfigure]: https://github.com/m50d/scalaz-transfigure
