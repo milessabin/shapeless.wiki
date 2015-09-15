@@ -52,6 +52,10 @@ VLBenchmarks except it is written in Scala, plays well with OpenCV, and can run 
 ##### Ensime
 [Ensime][ensime-server] is the ENhanced Scala Interaction Mode for text Editors (especially Emacs).
 
+##### expressier
+
+[expressier][expressier] is a type provider for regular expressions.
+
 ##### Finch
 [Finch][finch] a scala idiomatic version of Finagle HTTP.
 
