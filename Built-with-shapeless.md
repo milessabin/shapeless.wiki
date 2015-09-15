@@ -185,6 +185,7 @@ and multiple values.
 [delta]: https://github.com/stacycurl/delta
 [doobie]: https://github.com/tpolecat/doobie
 [ensime-server]: https://github.com/ensime/ensime-server
+[expressier]: https://github.com/travisbrown/expressier
 [finch]: https://github.com/finagle/finch
 [frameless]: https://github.com/adelbertc/frameless
 [framian]: https://github.com/tixxit/framian
