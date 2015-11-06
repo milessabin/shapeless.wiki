@@ -139,6 +139,9 @@ contexts.
 [shapeless-contrib][shapeless-contrib] provides automatic derivation of type class instances for Spire, ScalaCheck and
 Scalaz.
 
+##### shapeless-feat
+[shapeless-feat] is a port of [testing-feat](http://hackage.haskell.org/package/testing-feat) from Haskell to Scala. It allows fast enumeration of algebraic data types.
+
 ##### shapeless-refined-std
 [shapeless-refined-std][shapeless-refined-std] enriches the standard library, collections mostly, using the typelevel
 collections: tuples, shapeless' HList and Sized.
@@ -208,6 +211,7 @@ and multiple values.
 [scodec]: http://scodec.org/
 [scrupal]: https://github.com/scrupal/scrupal
 [shapeless-contrib]: https://github.com/typelevel/shapeless-contrib
+[shapeless-feat]: http://github.com/JanBessai/shapeless-feat
 [shapeless-refined-std]: https://github.com/alexarchambault/shapeless-refined-std
 [shapeless-rules]: https://github.com/mandubian/shapeless-rules
 [spark-columnar]: https://github.com/tresata/spark-columnar
