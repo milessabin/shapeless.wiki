@@ -228,6 +228,7 @@ and multiple values.
 * Intel
 * MFG Labs
 * Mister Bell
+* Morgan Stanley
 * QIWI
 * Teads
 * Toptal
