@@ -230,6 +230,7 @@ and multiple values.
 * Mister Bell
 * Morgan Stanley
 * QIWI
+* [Simple](http://simple.com)
 * Teads
 * Toptal
 * [Underscore consulting](http://underscore.io/)
