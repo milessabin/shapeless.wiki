@@ -16,7 +16,7 @@
 + [Type safe cast](./Feature-overview:-shapeless-2.0.0#type-safe-cast)
 + [Testing for non-compilation](./Feature-overview:-shapeless-2.0.0#testing-for-non-compilation)
 
-All the examples below assume you have previously imported shapeless.\_
+All the examples below assume you have previously imported shapeless.
 
 ### Polymorphic function values
 
