@@ -180,6 +180,7 @@ and multiple values.
 [akka-stream-extensions]: https://github.com/MfgLabs/akka-stream-extensions
 [anorm]: https://github.com/playframework/anorm
 [argonaut-shapeless]: https://github.com/alexarchambault/argonaut-shapeless
+[avro4s]: https://github.com/sksamuel/avro4s
 [axle]: http://axle-lang.org/
 [banana-rdf]: https://github.com/banana-rdf/banana-rdf
 [billy]: https://github.com/emchristiansen/Billy
