@@ -18,6 +18,9 @@ parse and transform the resulting datasets.
 ##### argonaut-shapeless
 [argonaut-shapeless][argonaut-shapeless] provides automatic codec generation for Argonaut.
 
+##### Avro4s
+[Avro4s][avro4s] is a schema generator and serialization / deserialization library for use with [Apache Avro](https://avro.apache.org).
+
 ##### Axle
 [Axle][axle] is a domain specific language for scientific cloud computing and visualization.
 
