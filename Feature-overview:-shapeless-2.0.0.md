@@ -390,8 +390,8 @@ selInt: Select[True]{type Out = Int} = $anon$1@2c7b5e2a
 scala> implicit val selString = new Select[False] { type Out = String }
 selString: Select[False]{type Out = String} = $anon$2@57632e36
 
-scala> def select[T](b: WitnessWith[Select])(t: b.Out) = t
-select: [T](b: shapeless.WitnessWith[Select])(t: b.Out)b.Out
+scala> def select(b: WitnessWith[Select])(t: b.instance.Out) = t
+select: (b: shapeless.WitnessWith[Select])(t: b.instance.Out)b.instance.Out
 
 scala> select(true)(23)
 res2: Int = 23
