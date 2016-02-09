@@ -55,6 +55,9 @@ VLBenchmarks except it is written in Scala, plays well with OpenCV, and can run 
 ##### Ensime
 [Ensime][ensime-server] is the ENhanced Scala Interaction Mode for text Editors (especially Emacs).
 
+##### enum
+[enum][enum] bridges the gap between Scala sealed traits and enumerations.
+
 ##### expressier
 
 [expressier][expressier] is a type provider for regular expressions.
@@ -106,12 +109,21 @@ Traversal, Optional, Prism and Iso. Monocle is strongly inspired by Haskell Lens
 ##### picopickle
 [picopickle][picopickle] is a simple yet extensible shapeless-based serialization library.
 
+##### play-json-derived-codecs
+[play-json-derived-codecs][play-json-derived-codecs] provides derivation of JSON codecs for algebraic data types.
+
+##### play-products
+[play-products][play-products] provides a more convenient syntax to work with cartesian structures.
+
 ##### PureCSV
 [PureCSV][purecsv] is a Scala library for working with the CSV format. The library gets rid of most of the boilerplate
 required to work with CSV.
 
 ##### PureConfig
 [PureConfig][pureconfig] is a Scala library for loading configurations. The library works by generating the boilerplate required to load Scala types from the configuration files.
+
+##### reactivemongo-derived-codecs
+[reactivemongo-derived-codecs][reactivemongo-derived-codecs] provides derivation of BSON codecs for algebraic data types.
 
 ##### refined
 [refined][refined] is a Scala library for refining types with type-level predicates which constrain the set of values
@@ -195,6 +207,7 @@ and multiple values.
 [delta]: https://github.com/stacycurl/delta
 [doobie]: https://github.com/tpolecat/doobie
 [ensime-server]: https://github.com/ensime/ensime-server
+[enum]: https://github.com/julienrf/enum
 [expressier]: https://github.com/travisbrown/expressier
 [finch]: https://github.com/finagle/finch
 [frameless]: https://github.com/adelbertc/frameless
@@ -209,8 +222,11 @@ and multiple values.
 [op-rabbit]: https://github.com/SpinGo/op-rabbit
 [parboiled2]: http://parboiled2.org
 [picopickle]: https://github.com/netvl/picopickle
+[play-json-derived-codecs]: https://github.com/julienrf/play-json-derived-codecs
+[play-products]: https://github.com/julienrf/play-products
 [purecsv]: https://github.com/melrief/PureCSV
 [pureconfig]: https://github.com/melrief/pureconfig
+[reactivemongo-derived-codecs]: https://github.com/julienrf/reactivemongo-derived-codecs
 [refined]: https://github.com/fthomas/refined
 [scalacheck-shapeless]: https://github.com/alexarchambault/scalacheck-shapeless
 [scalaz-transfigure]: https://github.com/m50d/scalaz-transfigure
@@ -244,3 +260,4 @@ and multiple values.
 * [Underscore consulting](http://underscore.io/)
 * Verizon
 * [X.AI](https://x.ai/)
+* [Zengularity](http://www.zengularity.com)
