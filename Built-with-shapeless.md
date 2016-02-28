@@ -140,6 +140,9 @@ contexts.
 ##### Scaledn
 [Scaledn][scaledn] is a Scala EDN parser/serializer/validator.
 
+##### Scalist
+[Scalist][scalist] is Todoist API client library for Scala.
+
 ##### scodec
 [scodec][scodec] is a suite of Scala libraries for working with binary data.
 
@@ -231,6 +234,7 @@ and multiple values.
 [scalacheck-shapeless]: https://github.com/alexarchambault/scalacheck-shapeless
 [scalaz-transfigure]: https://github.com/m50d/scalaz-transfigure
 [scaledn]: https://github.com/mandubian/scaledn
+[scalist]: https://github.com/vpavkin/scalist
 [scodec]: http://scodec.org/
 [scrupal]: https://github.com/scrupal/scrupal
 [shapeless-contrib]: https://github.com/typelevel/shapeless-contrib
