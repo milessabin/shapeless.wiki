@@ -75,6 +75,9 @@ VLBenchmarks except it is written in Scala, plays well with OpenCV, and can run 
 ##### Gremlin-Scala
 [Gremlin-Scala][gremlin-scala] a slim wrapper to make Gremlin - a JVM graph traversal library - usable from Scala.
 
+##### Henkan
+[Henkan][henkan] A small library that provides generic and yet typesafe transformation between case classes and runtime data types
+
 ##### incompletes
 [incompletes][incompletes] demonstrates an implementation of Shapeless-powered automatic derivation for "incomplete"
 type class instances.
@@ -254,6 +257,7 @@ and multiple values.
 * Barclays
 * Comcast
 * Commonwealth Bank of Australia
+* iHeartRadio
 * Intel
 * MFG Labs
 * Mister Bell
