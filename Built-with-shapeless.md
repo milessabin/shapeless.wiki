@@ -263,6 +263,7 @@ and multiple values.
 * Mister Bell
 * Morgan Stanley
 * QIWI
+* Scotiabank
 * [Simple](http://simple.com)
 * Teads
 * Toptal
