@@ -132,6 +132,8 @@ required to work with CSV.
 [refined][refined] is a Scala library for refining types with type-level predicates which constrain the set of values
 described by the refined type. It started as a port of the refined Haskell library.
 
+##### scala-cass
+[scala-cass][scala-cass] is a wrapper for the Java Cassandra driver that allows extraction from a Row with Scala types, or directly into a case class. Also has utility functions for the Session to read/write to Cassandra directly to/from a case class.
 ##### scalacheck-shapeless
 [scalacheck-shapeless][scalacheck-shapeless] automates the generation of arbitrary case classes/ADTs with scalacheck
 and shapeless.
@@ -234,6 +236,7 @@ and multiple values.
 [pureconfig]: https://github.com/melrief/pureconfig
 [reactivemongo-derived-codecs]: https://github.com/julienrf/reactivemongo-derived-codecs
 [refined]: https://github.com/fthomas/refined
+[scala-cass]: https://github.com/thurstonsand/scala-cass
 [scalacheck-shapeless]: https://github.com/alexarchambault/scalacheck-shapeless
 [scalaz-transfigure]: https://github.com/m50d/scalaz-transfigure
 [scaledn]: https://github.com/mandubian/scaledn
