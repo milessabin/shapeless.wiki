@@ -132,6 +132,9 @@ required to work with CSV.
 [refined][refined] is a Scala library for refining types with type-level predicates which constrain the set of values
 described by the refined type. It started as a port of the refined Haskell library.
 
+##### reftree
+[reftree][reftree] aims to provide visualizations for common functional data structures used in Scala. The visualizations are generated automatically from code, which allows to use them in an interactive fashion.
+
 ##### scala-cass
 [scala-cass][scala-cass] is a wrapper for the Java Cassandra driver that allows extraction from a Row with Scala types, or directly into a case class. Also has utility functions for the Session to read/write to Cassandra directly to/from a case class.
 ##### scalacheck-shapeless
@@ -198,6 +201,9 @@ layout for RDDs in Spark.
 [utils-open validation][utils-open] A library of standard validation functions and tools to compose them for single
 and multiple values.
 
+##### zipper
+[zipper][zipper] An implementation of Huet’s Zipper that is intended to be usable in many common scenarios.
+
 [tkfxin]: https://twitter.com/tkfxin/
 [takipi]: http://blog.takipi.com/the-top-100-scala-libraries-in-2015-based-on-64562-github-libraries/
 [akka-stream-extensions]: https://github.com/MfgLabs/akka-stream-extensions
@@ -236,6 +242,7 @@ and multiple values.
 [pureconfig]: https://github.com/melrief/pureconfig
 [reactivemongo-derived-codecs]: https://github.com/julienrf/reactivemongo-derived-codecs
 [refined]: https://github.com/fthomas/refined
+[reftree]: https://github.com/stanch/reftree
 [scala-cass]: https://github.com/thurstonsand/scala-cass
 [scalacheck-shapeless]: https://github.com/alexarchambault/scalacheck-shapeless
 [scalaz-transfigure]: https://github.com/m50d/scalaz-transfigure
@@ -254,6 +261,7 @@ and multiple values.
 [sqltyped]: https://github.com/jonifreeman/sqltyped
 [tabulate]:http://nrinaudo.github.io/tabulate/
 [utils-open]: https://github.com/paytronix/utils-open
+[zipper]: https://github.com/stanch/zipper
 
 ### Companies and projects using shapeless
 
