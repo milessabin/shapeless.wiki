@@ -222,6 +222,7 @@ and multiple values.
 [computation-expressions]: https://github.com/jedesah/computation-expressions
 [concatenative-lang]: https://github.com/noelwelsh/concatenative-lang
 [delta]: https://github.com/stacycurl/delta
+[diff]: https://github.com/xdotai/diff
 [doobie]: https://github.com/tpolecat/doobie
 [ensime-server]: https://github.com/ensime/ensime-server
 [enum]: https://github.com/julienrf/enum
