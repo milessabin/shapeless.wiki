@@ -50,7 +50,7 @@ VLBenchmarks except it is written in Scala, plays well with OpenCV, and can run 
 [delta][delta] computes type safe differences for Scala ADTs.
 
 ##### diff
-[diff][diff] Visually compare Scala data structures with out of the box support for arbitrary case classes.
+[diff][diff] visually compares Scala data structures with out of the box support for arbitrary case classes.
 
 ##### doobie
 [doobie][doobie] is a pure functional JDBC layer for Scala.
