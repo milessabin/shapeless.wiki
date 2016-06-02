@@ -777,7 +777,7 @@ The [shapeless-contrib][contrib] project also contains automatically derived typ
 
 Traversals and transformations of recursive types (eg. cons lists or trees) must themselves be recursive. Consequently
 type class instances which perform such operations must be recursive values in turn. This is problematic in Scala
-at the both the value and the type levels: at the value level the issue is that recursive type class instances would
+at both the value and the type levels: at the value level the issue is that recursive type class instances would
 have to be constructed lazily, whilst Scala doesn't natively support lazy implicit arguments; at the type level the
 issue is that during the type checking of expressions constructing recursive implicit values the implicit
 resolution mechanism would revisit types in a way that would trip the divergence checker.
