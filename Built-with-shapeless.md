@@ -112,6 +112,9 @@ Traversal, Optional, Prism and Iso. Monocle is strongly inspired by Haskell Lens
 ##### parboiled2
 [parboiled2][parboiled2] is a macro-based PEG parser generator for Scala 2.10+.
 
+##### phantom
+[phantom][phantom] is the Scala driver for Apache Cassandra/Datastax Enterprise.
+
 ##### picopickle
 [picopickle][picopickle] is a simple yet extensible shapeless-based serialization library.
 
@@ -277,6 +280,7 @@ and multiple values.
 * MFG Labs
 * Mister Bell
 * Morgan Stanley
+* [Outworkers](http://outworkers.com)
 * QIWI
 * Scotiabank
 * [Simple](http://simple.com)
