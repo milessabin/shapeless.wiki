@@ -65,6 +65,9 @@ VLBenchmarks except it is written in Scala, plays well with OpenCV, and can run 
 
 [expressier][expressier] is a type provider for regular expressions.
 
+##### finagle-postgres
+[finagle-postgres][finagle-postgres] is an asynchronous PostgreSQL client for Finagle.
+
 ##### Finch
 [Finch][finch] a scala idiomatic version of Finagle HTTP.
 
@@ -111,6 +114,9 @@ Traversal, Optional, Prism and Iso. Monocle is strongly inspired by Haskell Lens
 
 ##### parboiled2
 [parboiled2][parboiled2] is a macro-based PEG parser generator for Scala 2.10+.
+
+##### patchless
+[patchless][patchless] provides a data type and typeclass for representing updates to case classes, and parsing them from JSON.
 
 ##### phantom
 [phantom](http://github.com/outworkers/phantom) is the Scala driver for Apache Cassandra/Datastax Enterprise.
@@ -230,6 +236,7 @@ and multiple values.
 [ensime-server]: https://github.com/ensime/ensime-server
 [enum]: https://github.com/julienrf/enum
 [expressier]: https://github.com/travisbrown/expressier
+[finagle-postgres]: https://github.com/finagle/finagle-postgres
 [finch]: https://github.com/finagle/finch
 [frameless]: https://github.com/adelbertc/frameless
 [framian]: https://github.com/tixxit/framian
@@ -241,6 +248,7 @@ and multiple values.
 [monocle]: https://github.com/julien-truffaut/Monocle
 [ndim-rtree]: https://github.com/drostron/ndim-rtree
 [op-rabbit]: https://github.com/SpinGo/op-rabbit
+[patchless]: https://github.com/jeremyrsmith/patchless
 [parboiled2]: http://parboiled2.org
 [picopickle]: https://github.com/netvl/picopickle
 [play-json-derived-codecs]: https://github.com/julienrf/play-json-derived-codecs
