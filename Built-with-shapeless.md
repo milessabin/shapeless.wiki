@@ -47,7 +47,7 @@ VLBenchmarks except it is written in Scala, plays well with OpenCV, and can run 
 [concatenative-lang][concatenative-lang] is a simple concatentative language implemented using Shapeless.
 
 ##### DeepLearning.scala
-[DeepLearning.scala][DeepLearning.scala] a DSL for creating complex neural networks.
+[DeepLearning.scala][DeepLearning.scala] is a DSL for creating complex neural networks.
 
 ##### delta
 [delta][delta] computes type safe differences for Scala ADTs.
@@ -234,7 +234,7 @@ and multiple values.
 [computation-expressions]: https://github.com/jedesah/computation-expressions
 [concatenative-lang]: https://github.com/noelwelsh/concatenative-lang
 [delta]: https://github.com/stacycurl/delta
-[DeepLearning.scala]: https://github.com/ThoughtWorks/DeepLearning.scala
+[DeepLearning.scala]: https://github.com/ThoughtWorksInc/DeepLearning.scala
 [diff]: https://github.com/xdotai/diff
 [doobie]: https://github.com/tpolecat/doobie
 [ensime-server]: https://github.com/ensime/ensime-server
