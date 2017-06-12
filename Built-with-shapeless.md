@@ -166,6 +166,9 @@ contexts.
 ##### Scalist
 [Scalist][scalist] is Todoist API client library for Scala.
 
+##### Scanamo
+[Scanamo][scanamo] makes communicating with DynamoDB from Scala simpler, safer and more idiomatic.
+
 ##### scodec
 [scodec][scodec] is a suite of Scala libraries for working with binary data.
 
@@ -267,6 +270,7 @@ and multiple values.
 [scalaz-transfigure]: https://github.com/m50d/scalaz-transfigure
 [scaledn]: https://github.com/mandubian/scaledn
 [scalist]: https://github.com/vpavkin/scalist
+[scanamo]: https://github.com/guardian/scanamo
 [scodec]: http://scodec.org/
 [scrupal]: https://github.com/scrupal/scrupal
 [shapeless-contrib]: https://github.com/typelevel/shapeless-contrib
