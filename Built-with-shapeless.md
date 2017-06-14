@@ -40,6 +40,9 @@ VLBenchmarks except it is written in Scala, plays well with OpenCV, and can run 
 ##### case-app
 [case-app][case-app] provides type-level & seamless command-line argument parsing for Scala.
 
+##### chimney
+[chimney](https://github.com/scalaland/chimney) is a Scala library for boilerplate-free data transformations
+
 ##### computation-expressions
 [computation-expressions][computation-expressions] are an alternative for Scala for-comprehensions.
 
@@ -111,6 +114,9 @@ Traversal, Optional, Prism and Iso. Monocle is strongly inspired by Haskell Lens
 
 ##### ndim-tree
 [ndim-rtree][ndim-rtree] is an N-Dimensional Generic R-Tree leveraging Shapeless and Spire.
+
+##### octopus
+[octopus](https://github.com/krzemin/octopus) provides boilerplate-free derivations for validation typeclasses
 
 ##### Op-Rabbit
 [Op-Rabbit][op-rabbit] is an opinionated RabbitMQ library for Scala and Akka.
