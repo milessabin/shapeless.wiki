@@ -27,6 +27,9 @@ parse and transform the resulting datasets.
 ##### Banana RDF
 [banana-rdf][banana-rdf] is a library for RDF, SPARQL and Linked Data technologies in Scala.
 
+##### Bamboomigrate
+[Bamboomigrate][bamboomigrate] Bamboomigrate is a Scala library that aids to transform types into other types (for instance case classes), purely at compile time.
+
 ##### Billy
 [Billy][billy] is a framework for testing local visual descriptors, eg SIFT, SURF, and BRIEF. It is similar to
 VLBenchmarks except it is written in Scala, plays well with OpenCV, and can run seamlessly on a desktop or a cluster.
@@ -236,6 +239,7 @@ and multiple values.
 [avro4s]: https://github.com/sksamuel/avro4s
 [axle]: http://axle-lang.org/
 [banana-rdf]: https://github.com/banana-rdf/banana-rdf
+[bamboomigrate]: https://github.com/valenterry/bamboomigrate
 [billy]: https://github.com/emchristiansen/Billy
 [bitcoin-lib]: https://github.com/ACINQ/bitcoin-lib
 [bond]: https://github.com/fwbrasil/bond
@@ -297,6 +301,7 @@ and multiple values.
 * Barclays
 * Comcast
 * Commonwealth Bank of Australia
+* [Galeria Kaufhof GmbH](https://www.galeria-kaufhof.de/)
 * iHeartRadio
 * Intel
 * MFG Labs
