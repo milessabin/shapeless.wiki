@@ -28,7 +28,7 @@ parse and transform the resulting datasets.
 [banana-rdf][banana-rdf] is a library for RDF, SPARQL and Linked Data technologies in Scala.
 
 ##### Bamboomigrate
-[Bamboomigrate][bamboomigrate] Bamboomigrate is a Scala library that aids to transform types into other types (for instance case classes), purely at compile time.
+[Bamboomigrate][bamboomigrate] is a Scala library that aids to transform types into other types (for instance case classes), purely at compile time.
 
 ##### Billy
 [Billy][billy] is a framework for testing local visual descriptors, eg SIFT, SURF, and BRIEF. It is similar to
