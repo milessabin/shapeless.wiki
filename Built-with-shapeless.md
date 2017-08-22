@@ -221,6 +221,9 @@ layout for RDDs in Spark.
 ##### sqltyped
 [sqltyped][sqltyped]  converts SQL string literals into typed functions at compile time.
 
+##### swakka
+[swakka][swakka] Provides a Swagger/OpenApi case class model from which it can derive akka-http Routes and Swagger JSON.
+ 
 ##### tabulate
 [tabulate][tabulate] is a Scala CSV parsing / serialisation library with a heavy emphasis on correctness and type safety.
 
@@ -292,6 +295,7 @@ and multiple values.
 [spray]: http://spray.io/
 [spray-json-shapeless]: https://github.com/fommil/spray-json-shapeless
 [sqltyped]: https://github.com/jonifreeman/sqltyped
+[swakka]: https://bitbucket.org/jtownson/swakka
 [tabulate]:http://nrinaudo.github.io/tabulate/
 [utils-open]: https://github.com/paytronix/utils-open
 [zipper]: https://github.com/stanch/zipper
