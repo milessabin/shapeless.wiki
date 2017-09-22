@@ -231,6 +231,9 @@ layout for RDDs in Spark.
 [utils-open validation][utils-open] A library of standard validation functions and tools to compose them for single
 and multiple values.
 
+##### xenomorph
+[xenomorph][xenomorph] A library for creating schema describing your data types which can be interpreted to parsers, serializers, generators, and more.
+
 ##### zipper
 [zipper][zipper] An implementation of Huet’s Zipper that is intended to be usable in many common scenarios.
 
@@ -298,6 +301,7 @@ and multiple values.
 [swakka]: https://bitbucket.org/jtownson/swakka
 [tabulate]:http://nrinaudo.github.io/tabulate/
 [utils-open]: https://github.com/paytronix/utils-open
+[xenomorph]: https://github.com/nuttycom/xenomorph
 [zipper]: https://github.com/stanch/zipper
 
 ### Companies and projects using shapeless
