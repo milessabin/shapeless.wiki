@@ -49,6 +49,9 @@ VLBenchmarks except it is written in Scala, plays well with OpenCV, and can run 
 ##### computation-expressions
 [computation-expressions][computation-expressions] are an alternative for Scala for-comprehensions.
 
+##### cron4s
+[cron4s](https://github.com/alonsodomin/cron4s) is a cross-platform Scala CRON expression parser.
+
 ##### concatenative-lang
 [concatenative-lang][concatenative-lang] is a simple concatentative language implemented using Shapeless.
 
