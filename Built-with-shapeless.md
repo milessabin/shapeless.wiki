@@ -313,6 +313,7 @@ and multiple values.
 * Comcast
 * Commonwealth Bank of Australia
 * [Galeria Kaufhof GmbH](https://www.galeria-kaufhof.de/)
+* [HomeBay](https://www.homebay.com)
 * iHeartRadio
 * Intel
 * MFG Labs
