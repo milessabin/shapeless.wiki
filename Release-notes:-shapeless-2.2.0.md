@@ -5,7 +5,7 @@ shapeless 2.2.0 should be source and binary compatible with shapeless
 guide from shapeless 2.0.0 to 2.1.0][migration] is still applicable and
 is available on the [shapeless wiki][wiki].
 
-Contributors for shapeless 2.2.0 are,
+Contributors for shapeless 2.2.0 are:
 
 * Alexander Konovalov ([@alexknvl](https://twitter.com/alexknvl))
 * Alexandre Archambault ([@alxarchambault](https://twitter.com/alxarchambault))
