@@ -121,6 +121,9 @@ Traversal, Optional, Prism and Iso. Monocle is strongly inspired by Haskell Lens
 ##### ndim-tree
 [ndim-rtree][ndim-rtree] is an N-Dimensional Generic R-Tree leveraging Shapeless and Spire.
 
+#### noschema
+[noschema](https://github.com/yongjiaw/datacrafts) deals with NoSQL schema evolution.
+
 ##### octopus
 [octopus](https://github.com/krzemin/octopus) provides boilerplate-free derivations for validation typeclasses
 
