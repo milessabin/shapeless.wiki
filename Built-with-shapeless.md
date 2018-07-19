@@ -312,6 +312,7 @@ and multiple values.
 
 ### Companies and projects using shapeless
 
+* [Acorns](https://acorns.com)
 * Barclays
 * Comcast
 * Commonwealth Bank of Australia
