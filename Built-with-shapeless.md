@@ -316,6 +316,7 @@ and multiple values.
 * Barclays
 * Comcast
 * Commonwealth Bank of Australia
+* [Connecterra](https://www.connecterra.io)
 * [Galeria Kaufhof GmbH](https://www.galeria-kaufhof.de/)
 * [HomeBay](https://www.homebay.com)
 * iHeartRadio
