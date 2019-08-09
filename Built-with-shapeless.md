@@ -221,9 +221,6 @@ layout for RDDs in Spark.
 ##### spray
 [spray][spray] is an open-source toolkit for building REST/HTTP-based integration layers on top of Scala and Akka.
 
-##### spray-json-shapeless
-[spray-json-shapeless][spray-json-shapeless] automatically derives spray-json JsonFormats.
-
 ##### sqltyped
 [sqltyped][sqltyped]  converts SQL string literals into typed functions at compile time.
 
