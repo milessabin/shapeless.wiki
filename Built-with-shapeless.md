@@ -30,6 +30,9 @@ parse and transform the resulting datasets.
 ##### Bamboomigrate
 [Bamboomigrate][bamboomigrate] is a Scala library that aids to transform types into other types (for instance case classes), purely at compile time.
 
+##### Big Data Types
+[big-data-types](https://github.com/data-tools/big-data-types) is a library to transform types and case classes into database types and schemas for big data tools like BigQuery or Spark
+
 ##### Billy
 [Billy][billy] is a framework for testing local visual descriptors, eg SIFT, SURF, and BRIEF. It is similar to
 VLBenchmarks except it is written in Scala, plays well with OpenCV, and can run seamlessly on a desktop or a cluster.
